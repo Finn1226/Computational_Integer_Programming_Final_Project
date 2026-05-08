@@ -1,0 +1,21 @@
+{
+  "created_at": "2026-05-07T19:28:46",
+  "dataset_dir": "dataset2",
+  "time_limit": 600.0,
+  "instances": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09"
+  ],
+  "formulations": [
+    "F1_natural",
+    "F2_clique_strengthened"
+  ],
+  "note": "Dataset 2 uses F1 and F2 only; F3 is not run because feasible-group enumeration is not practical at these sizes."
+}

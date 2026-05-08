@@ -1,0 +1,22 @@
+{
+  "created_at": "2026-05-07T15:51:58",
+  "dataset_dir": "dataset1",
+  "time_limit": 120.0,
+  "instances": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10"
+  ],
+  "formulations": [
+    "F1_natural",
+    "F2_clique_strengthened",
+    "F3_extended_partitioning"
+  ]
+}
